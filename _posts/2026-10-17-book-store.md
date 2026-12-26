@@ -23,8 +23,7 @@ This is the first machine I've analyzed on the HackingHub platform. It was a tru
 
 Room URL: [https://app.hackinghub.io/hubs/book-store](https://app.hackinghub.io/hubs/book-store)
 
-> [!NOTE] P.S: 
-> The HackingHub labs have a link whose subdomain changes every hour. In my report, I referred to the subdomain as “$variable” to avoid having to change it all the time. 
+> NOTE!: The HackingHub labs have a link whose subdomain changes every hour. In my report, I referred to the subdomain as “$variable” to avoid having to change it all the time. 
 
 ---
 ### RESONNAISSANCE
