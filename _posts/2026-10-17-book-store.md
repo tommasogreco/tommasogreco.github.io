@@ -167,8 +167,7 @@ There are 3 internal API: `www, api and db`
 
  ![Exfil swagger.json](https://tommasogreco.github.io/assets/img/blogs/bookstore/burp5.webp)
 
-> [!NOTE] Note
-> I found swagger.json fuzzing
+> NOTE: I found swagger.json fuzzing
 
 I try a SSRF attack in the field of the XML: `<coverImageUrl>http://FUZZ1/FUZZ2</coverImageUrl>`
 I obtain the endpoint for the `swagger.json` file.
@@ -308,8 +307,7 @@ drwxr-xr-x 2 root root  4096 Oct 15 13:34 __pycache__
 ```
 
 
-> [!NOTE] P.S:
-> `urllib` is Python's built-in package for working with URLs and HTTP requests. Because it is included in the Python standard library, you don't need to install external libraries like `requests` to make basic network requests or process URLs.
+> NOTE: `urllib` is Python's built-in package for working with URLs and HTTP requests. Because it is included in the Python standard library, you don't need to install external libraries like `requests` to make basic network requests or process URLs.
 
 Listing a "root" directory and I found some interesting files including ".bash_history"
 Execute `cat .bash_history`:
