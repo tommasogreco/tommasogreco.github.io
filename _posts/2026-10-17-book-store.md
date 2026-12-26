@@ -121,13 +121,10 @@ At this moment, I have be honest, I thought about how to find the most advanced 
 
  ![Hidden books](https://tommasogreco.github.io/assets/img/blogs/bookstore/www-store4.webp)
 
- [Book A with XML format](https://tommasogreco.github.io/assets/img/blogs/bookstore/www-store5.webp)
-
- [Book A with XML format](https://tommasogreco.github.io/assets/img/blogs/bookstore/www-store5.webp)
+ ![Book A with XML format](https://tommasogreco.github.io/assets/img/blogs/bookstore/www-store5.webp)
 
 
-> [!NOTE] Note
-> Is necessary insert "X-Forwarded-For: localhost" in each new request
+> NOTE!: Is necessary insert "X-Forwarded-For: localhost" in each new request
 
 ### EXPLOITATION
 
