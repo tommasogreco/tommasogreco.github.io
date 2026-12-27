@@ -17,6 +17,7 @@ tags:
 image:
   path: assets/img/blogs/bookstore/bookstore.png
   alt: Book Store - HackingHub Writeup
+  
 ---
 ### INTRO
 This is the first machine I've analyzed on the HackingHub platform. It was a truly rewarding experience that led me to reflect and seek solutions - much more so than for other LABs.
