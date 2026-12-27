@@ -15,7 +15,7 @@ tags:
   - SSRF injection
   - SQLi
 image:
-  path: assets/img/blogs/bookstore/bookstore.webp
+  path: assets/img/blogs/bookstore/bookstore.png
   alt: Book Store - HackingHub Writeup
 ---
 ### INTRO
